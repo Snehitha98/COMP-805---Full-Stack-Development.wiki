@@ -1,6 +1,7 @@
 **Sprint 1**
 
 ***
+* Created Sprint report's wiki page.
 * Created Harshani's Contributions wiki page.
 * Cloned the repo and set up the new environment.
 * Created dev-branch and merged the changes by creating a pull-request.
