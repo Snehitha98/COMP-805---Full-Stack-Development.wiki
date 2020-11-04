@@ -1,4 +1,4 @@
-##  Sprint Report 1
+[Sprint Report 1](https://github.com/2020-fall-comp-705-805/4-snehitha-harshani/wiki/Sprint-Report-1)
 ***
 November 3, 2020
 
