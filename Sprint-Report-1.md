@@ -106,6 +106,15 @@ Harshani's work done for this sprint 1
    
 
 4.1 Briefly describe time-bound, specific tasks to be assigned to team members.  
-    
 
+```
+Snehitha : Generating fake data using Faker 
+Harshani : Explore what python libraries to use in-order to import the internship excel sheet to program.
+
+we will make changes according to the tasks given in sprint-2
+
+```
+    
 4.2 Name the work products that will evidence the team members' expected work.
+
+
