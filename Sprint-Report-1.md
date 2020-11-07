@@ -51,6 +51,7 @@ Snehitha's work done for this sprint 1
 * Created new_branch and merged the changes based on feedback by creating a pull request.
 * Created issues and assigned to harshani.
 * Deployed project to heroku.
+[Heroku URL ](https://lit-scrubland-58384.herokuapp.com/)
 
 Harshani's work done for this sprint 1
 
