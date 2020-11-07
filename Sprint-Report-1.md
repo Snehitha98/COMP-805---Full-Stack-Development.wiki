@@ -51,7 +51,7 @@ Snehitha's work done for this sprint 1
 * Created new_branch and merged the changes based on feedback by creating a pull request.
 * Created issues and assigned to harshani.
 * Deployed project to heroku.
-[Heroku URL ](https://lit-scrubland-58384.herokuapp.com/)
+
 
 Harshani's work done for this sprint 1
 
@@ -63,6 +63,8 @@ Harshani's work done for this sprint 1
 * updated views.py and urls.py to display "hello World!" in homepage.
 * Created few issues and assigned to Snehitha, reviewed changes done by Snehitha.
 ```
+
+
 2.2 Reflect on:
 
 * what went as planned
@@ -119,3 +121,6 @@ we will make changes according to the tasks given in sprint-2
 4.2 Name the work products that will evidence the team members' expected work.
 
 
+4.3 Heroku Deployment URL
+
+[Heroku URL ](https://lit-scrubland-58384.herokuapp.com/)
