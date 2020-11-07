@@ -9,3 +9,4 @@
 * Created new_branch and merged the changes based on feedback by creating a pull request.
 * Created issues and assigned to harshani.
 * Deployed project to heroku.
+* Fixed pylint errors
