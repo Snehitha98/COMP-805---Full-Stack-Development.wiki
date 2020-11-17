@@ -21,3 +21,5 @@
 * Created navigation-bar and added import button in the nav-link
 * Checked and fixed pylint errors for sprint-2 code
 * Deployed the project to Heroku
+* Created new_branch and merged the changes based on feedback by creating a pull request.
+* Created issues and assigned to harshani.
