@@ -8,18 +8,36 @@
 
 **1.2.1.forms of communications:** We communicated over slack, zoom and i-messages for discussion about the project. 
 
-**1.2.2 frequency:** 
+**1.2.2 frequency:** We spoke 7-8 times in this week
 
-**1.2.3 time estimates for work you've done together:** 
+**1.2.3 time estimates for work you've done together:** 15-16 hours
 
 **2 Work Assignments:** What did your team do this sprint?
 
-**Quantitative evaluation: 2.1 Give a measure of overall task completion relative to the Actionable Plan (%):** 
+
+
+**Quantitative evaluation: 2.1 Give a measure of overall task completion relative to the Actionable Plan (%):** 10
 
 **Qualitative evaluation 2.2 Include your team plan from previous sprint (not applicable for sprint 1)**
+Generating fake data using Faker and load data to database
 
 **2.3 Briefly describe the tasks and team member work assignments.** 
 
+Harshani's work done for Sprint 2:
+* updated models to add/delete some fields
+* created views.py to add logic to import data from excel
+* Created urls.py to navigate to import_file page
+* created template for import_file page
+* Created Fake data to generate and load into db
+* tested app for Heroku deployment
+
+Snehitha's work done for Sprint 2:
+* Modified settings.py to point to postgres db
+* Created Student,Internship and InternshipAssignment models
+* Created base.html and home.html page
+* Created navigation-bar and added import button in the nav-link
+* Checked and fixed pylint errors for sprint-2 code
+* Deployed the project to Heroku
 
 **2.4 Reflect on:**
 
