@@ -17,6 +17,7 @@
 **Quantitative evaluation: 2.1 Give a measure of overall task completion relative to the Actionable Plan (%):** 10
 
 **Qualitative evaluation 2.2 Include your team plan from previous sprint (not applicable for sprint 1)**
+
 Generating fake data using Faker and load data to database
 
 **2.3 Briefly describe the tasks and team member work assignments.** 
