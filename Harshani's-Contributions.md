@@ -12,9 +12,9 @@
 **Sprint 2**
 
 ***
-* updated models to add/delete some fields
+* Updated models to add/delete some fields
 * Created views.py to add logic to import data from excel
 * Created urls.py to navigate to import_file page
 * Created template for import_file page
 * Created Fake data to generate and load into db
-* tested app for Heroku deployment
+* Tested app for Heroku deployment
