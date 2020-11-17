@@ -11,7 +11,7 @@
 
 **Sprint 2**
 
-Harshani's work done for Sprint 2:
+***
 * updated models to add/delete some fields
 * Created views.py to add logic to import data from excel
 * Created urls.py to navigate to import_file page
