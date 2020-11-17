@@ -18,3 +18,5 @@
 * Created template for import_file page
 * Created Fake data to generate and load into db
 * Tested app for Heroku deployment
+* Created dev-branch and merged the changes by creating a pull-request.
+* Created few issues and assigned to Snehitha, reviewed changes done by Snehitha.
