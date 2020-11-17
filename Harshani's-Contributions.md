@@ -8,3 +8,13 @@
 * Created README and .gitignore files.
 * updated views.py and urls.py to display "hello World!" in homepage.
 * Created few issues and assigned to Snehitha, reviewed changes done by Snehitha.
+
+**Sprint 2**
+
+Harshani's work done for Sprint 2:
+* updated models to add/delete some fields
+* Created views.py to add logic to import data from excel
+* Created urls.py to navigate to import_file page
+* Created template for import_file page
+* Created Fake data to generate and load into db
+* tested app for Heroku deployment
