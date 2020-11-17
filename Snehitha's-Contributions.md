@@ -10,3 +10,14 @@
 * Created issues and assigned to harshani.
 * Deployed project to heroku.
 * Fixed pylint errors
+
+**Sprint 2**
+
+
+***
+* Modified settings.py to point to postgres db
+* Created Student,Internship and InternshipAssignment models
+* Created base.html and home.html page
+* Created navigation-bar and added import button in the nav-link
+* Checked and fixed pylint errors for sprint-2 code
+* Deployed the project to Heroku
