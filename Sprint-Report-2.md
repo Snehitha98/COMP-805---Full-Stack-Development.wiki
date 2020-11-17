@@ -6,7 +6,7 @@
 
 **Quantitative evaluation:** 5-(very effectively&productively)
 
-**1.2.1.forms of communications:** We communicated over slack, zoom and i-messages for discussion about the project. 
+**1.2.1.forms of communications:** We communicated in-person
 
 **1.2.2 frequency:** We spoke 7-8 times in this week
 
