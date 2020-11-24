@@ -23,3 +23,16 @@
 * Deployed the project to Heroku
 * Created new_branch and merged the changes based on feedback by creating a pull request.
 * Created issues and assigned to harshani.
+
+**Sprint 3**
+
+
+***
+
+* Read internship Assignment records from database
+* update internship Assignment details to display in UI
+* modified .css and .js files to display table
+* Added sorting logic for internship Assignment table
+* Created drop down for internship, internship Assignment model to search the records
+* fixed styling errors
+* Deployed the app to heroku
