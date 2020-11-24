@@ -36,3 +36,5 @@
 * Created drop down for internship, internship Assignment model to search the records
 * fixed styling errors
 * Deployed the app to heroku
+* Created new_branch and merged the changes based on feedback by creating a pull request.
+* Created issues and assigned to harshani.
