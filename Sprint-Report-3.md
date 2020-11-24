@@ -22,7 +22,7 @@ Read data from database, Sorting the data, searching the data and implementing d
 
 **2.3 Briefly describe the tasks and team member work assignments.** 
 
-Harshani's work done for Sprint 2:
+Harshani's work done for Sprint 3:
 * Read student,internship records from database
 * update unh id field to be unique
 * update student and internship details to display in UI
@@ -30,7 +30,7 @@ Harshani's work done for Sprint 2:
 * Added sorting logic for student, internship table
 * Created dropdown for student model to search the records
 
-Snehitha's work done for Sprint 2:
+Snehitha's work done for Sprint 3:
 * Read internship Assignment records from database
 * update internship Assignment details to display in UI
 * modified .css and .js files to display table
