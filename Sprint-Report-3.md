@@ -56,7 +56,7 @@ We completed the assigned task
 **3 Problems**
 
 **3.1 What impediments/difficulties/problems did the team encounter?**
-* When we search a record in dropdown, it displays an error " " but searching properly.
+* When we search a record in dropdown, it displays an error message "Select a valid choice. That choice is not one of the available choices." but it is searching properly.
 * css is not reflecting
 * css is not loading in heroku
 
