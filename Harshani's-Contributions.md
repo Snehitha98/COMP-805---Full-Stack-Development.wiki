@@ -35,3 +35,13 @@
 * Tested app for Heroku deployment
 * Created dev-branch and merged the changes by creating a pull-request.
 * Created few issues and assigned to Snehitha, reviewed changes done by Snehitha.
+
+**Sprint 4**
+
+***
+* Created sign-in and sign out page
+* Implemented Login required authentication feature
+* Implemented validations for the page
+* Tested the app for working
+* Created dev-branch and merged the changes by creating a pull-request.
+* Created few issues and assigned to Snehitha, reviewed changes done by Snehitha.
