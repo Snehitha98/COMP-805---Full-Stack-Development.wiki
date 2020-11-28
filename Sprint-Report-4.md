@@ -22,14 +22,14 @@ Add login,logout,register and validation functionalities
 
 **2.3 Briefly describe the tasks and team member work assignments.** 
 
-Harshani's work done for Sprint 3:
+Harshani's work done for Sprint 4:
 * Created sign-in and sign out page
 * Implemented Login required authentication feature
 * Implemented validations for the page
 * Tested the app for working
 
 
-Snehitha's work done for Sprint 3:
+Snehitha's work done for Sprint 4:
 * Created user registration page
 * Implemented Validations for the page
 * Fixed pylint errors
