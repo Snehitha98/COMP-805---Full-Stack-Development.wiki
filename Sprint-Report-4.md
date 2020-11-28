@@ -1,6 +1,6 @@
-**Author** Snehitha Mamidi
+**Author** Harshani Aitharaju
 
-**Date** 11/24/2020
+**Date** 11/28/2020
 
 **1 Communication: How did your team communicate and interact during this sprint?**
 
@@ -14,40 +14,36 @@
 
 **2 Work Assignments:** What did your team do this sprint?
 
-**Quantitative evaluation: 2.1 Give a measure of overall task completion relative to the Actionable Plan (%):*20* 
+**Quantitative evaluation: 2.1 Give a measure of overall task completion relative to the Actionable Plan (%):*40* 
 
 **Qualitative evaluation 2.2 Include your team plan from previous sprint (not applicable for sprint 1)**
 
-Read data from database, Sorting the data, searching the data and implementing dropdown for input fields.
+Add login,logout,register and validation functionalities 
 
 **2.3 Briefly describe the tasks and team member work assignments.** 
 
 Harshani's work done for Sprint 3:
-* Read student,internship records from database
-* update unh id field to be unique
-* update student and internship details to display in UI
-* Added relevant .css and .js files to display table
-* Added sorting logic for student, internship table
-* Created dropdown for student model to search the records
+* Created sign-in and sign out page
+* Implemented Login required authentication feature
+* Implemented validations for the page
+* Tested the app for working
+
 
 Snehitha's work done for Sprint 3:
-* Read internship Assignment records from database
-* update internship Assignment details to display in UI
-* modified .css and .js files to display table
-* Added sorting logic for internship Assignment table
-* Created drop down for internship, internship Assignment model to search the records
-* fixed styling errors
-* Deployed the app to heroku
+* Created user registration page
+* Implemented Validations for the page
+* Fixed pylint errors
+* Deployed the app to Heroku
 
 **2.4 Reflect on:**
 
 **2.4.1 what went as planned**: 
 
-We planned to read the data from database, create dropdown for search fields. Everything went as planned.
+We planned to implement login and logout,register and only allow the logged in users to view the pages. Everything went as planned
 
 **2.4.2 what had to change and why:** 
 
-we did not change or modify anything from what we planned.
+we did not change or modify anything from what we planned,we did everything as planned
 
 **2.4.3 what is missing from full task completion (if applicable)** :
 We completed the assigned task
@@ -56,30 +52,26 @@ We completed the assigned task
 **3 Problems**
 
 **3.1 What impediments/difficulties/problems did the team encounter?**
-* When we search a record in dropdown, it displays an error message "Select a valid choice. That choice is not one of the available choices." but it is searching properly.
-* css is not reflecting
-* css is not loading in heroku
+* We did not understand how to implement loginrequiredmixin, later we figured it out
 
 **3.2 What's the source/cause of the problem?** 
 
-* We are not sure why we are getting the error message while searching.
-* we have some issues with the static folder hence the css is not reflecting and loading in heroku.
+* we were using it like a class-based view,but we have referred google and figured out how to write the loginrequired feature for methods
 
 **3.2 What decisions did the team make to address the problem**. 
 
-* We have searched google but we didn't come up with any solution.
-* We decided to ask the professor in next class.
+* We have searched google and came up with the solution
 
 **4 Next Sprint Actionable Plan: What tasks does your team plan for the coming sprint?**
 
-We will implement login Authentication and add operation for records.
+we will implement delete and update feautures for the next sprint
 
 **4.1 Briefly describe time-bound, specific tasks to be assigned to team members.**
 
-Login Authentication and sign up - Snehitha
-Add operation for records - Harshani
+delete data-harshani
+update data-snehitha
 
-We will change according to the tasks assigned for Sprint - 4
+We will change according to the tasks assigned for Sprint - 5
 
 
 **4.2 Name the work products that will evidence the team members' expected work.**
