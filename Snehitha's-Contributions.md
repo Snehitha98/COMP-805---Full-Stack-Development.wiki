@@ -38,3 +38,15 @@
 * Deployed the app to heroku
 * Created new_branch and merged the changes based on feedback by creating a pull request.
 * Created issues and assigned to harshani.
+
+
+**Sprint 4**
+
+
+***
+* Created user registration page
+* Implemented Validations for the page
+* Fixed pylint errors
+* Deployed the app to Heroku
+* Created new_branch and merged the changes based on feedback by creating a pull request.
+* Created issues and assigned to harshani.
