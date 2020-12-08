@@ -49,7 +49,6 @@
 **Sprint 5**
 
 ***
-Harshani's work done for Sprint 5:
 
 * Added update functionality for Students page
 * Updated student_id to be unique for Students page
