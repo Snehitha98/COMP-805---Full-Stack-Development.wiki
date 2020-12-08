@@ -23,10 +23,22 @@ To implement update, delete and create new record functionality.
 
 Harshani's work done for Sprint 5:
 
+* Added update functionality for Students page
+* Updated student_id to be unique for Students page
+* Added update functionality for InternshipAssignment page
+* Added delete functionality for InternshipAssignment page
+* Added "Create new record" for InternshipAssignment page
+* Deployed the app to Heroku
 
 
 Snehitha's work done for Sprint 5:
 
+* Added delete functionality for Students page
+* Added "Create new record" for Students page
+* Added update functionality for Internship page
+* Added delete functionality for Internship page
+* Added "Create new record" for Internship page
+* Fixed pylint errors
 
 **2.4 Reflect on:**
 
