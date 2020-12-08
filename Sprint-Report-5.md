@@ -83,4 +83,4 @@ We will change according to the tasks assigned for Sprint - 6
 GitHub will be the best evidence for our work, different attributes like wiki, issues,project board,commits and pull requests are great identiifers of how much effort was put for this sprint-3.
 
 
-Heroku Deployment URL:
+Heroku Deployment URL:[https://agile-plateau-47334.herokuapp.com/ ](https://agile-plateau-47334.herokuapp.com/ )
