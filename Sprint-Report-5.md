@@ -17,7 +17,7 @@
 
 **Qualitative evaluation 2.2 Include your team plan from previous sprint (not applicable for sprint 1)**
 
-
+To implement update, delete and create new record functionality.
 
 **2.3 Briefly describe the tasks and team member work assignments.** 
 
@@ -32,7 +32,7 @@ Snehitha's work done for Sprint 5:
 
 **2.4.1 what went as planned**: 
 
-We planned to implement login and logout,register and only allow the logged in users to view the pages. Everything went as planned
+We planned to implement update,delete and create new record. Everything went as planned
 
 **2.4.2 what had to change and why:** 
 
