@@ -58,18 +58,19 @@ We completed the assigned task
 
 **3.1 What impediments/difficulties/problems did the team encounter?**
 
+Initially we faced some difficulties with updating the records,later we figured out how to do that
 
 **3.2 What's the source/cause of the problem?** 
 
-
+student_id field is not auto incrementing, when we made it auto-field then while saving in form we dont have specify manually
 
 **3.2 What decisions did the team make to address the problem**. 
 
-
+we made referred google and made the student_id field auto-incrementing which solved the problem
 
 **4 Next Sprint Actionable Plan: What tasks does your team plan for the coming sprint?**
 
-
+Creating role and asking the user to specify a role and providing access only based on the roles
 
 **4.1 Briefly describe time-bound, specific tasks to be assigned to team members.**
 
