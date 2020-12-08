@@ -50,3 +50,19 @@
 * Deployed the app to Heroku
 * Created new_branch and merged the changes based on feedback by creating a pull request.
 * Created issues and assigned to harshani.
+
+
+**Sprint 5**
+
+
+***
+
+* Added delete functionality for Students page
+* Added "Create new record" for Students page
+* Added update functionality for Internship page
+* Added delete functionality for Internship page
+* Added "Create new record" for Internship page
+* Fixed pylint errors
+* Tested the app working in Heroku
+* Created new_branch and merged the changes based on feedback by creating a pull request.
+* Created issues and assigned to harshani.
