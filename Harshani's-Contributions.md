@@ -51,9 +51,9 @@
 ***
 Harshani's work done for Sprint 5:
 
-Added update functionality for Students page
-Updated student_id to be unique for Students page
-Added update functionality for InternshipAssignment page
-Added delete functionality for InternshipAssignment page
-Added "Create new record" for InternshipAssignment page
-Deployed the app to Heroku
+* Added update functionality for Students page
+* Updated student_id to be unique for Students page
+* Added update functionality for InternshipAssignment page
+* Added delete functionality for InternshipAssignment page
+* Added "Create new record" for InternshipAssignment page
+* Deployed the app to Heroku
