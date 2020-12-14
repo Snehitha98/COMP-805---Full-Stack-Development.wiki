@@ -7,6 +7,7 @@
 **Quantitative evaluation:** 5-(very effectively&productively)
 
 **1.2.1.forms of communications:** We communicated in zoom
+
 **1.2.2 frequency:** We spoke 7 times in this week
 
 **1.2.3 time estimates for work you've done together:** 16 hours
@@ -70,10 +71,7 @@ We do not have any further sprints.
 
 **4.1 Briefly describe time-bound, specific tasks to be assigned to team members.**
 
-
-
-We will change according to the tasks assigned for Sprint - 6
-
+We have no more sprints to work-on
 
 **4.2 Name the work products that will evidence the team members' expected work.**
 
