@@ -56,3 +56,13 @@
 * Added delete functionality for InternshipAssignment page
 * Added "Create new record" for InternshipAssignment page
 * Deployed the app to Heroku
+
+
+**Sprint 6**
+
+***
+
+* Added incoming and current students role.
+* Provided access to the incoming and current student roles to display only internships.
+* Rearranged the login and sign-up pages.
+* Tested the app for working in heroku.
