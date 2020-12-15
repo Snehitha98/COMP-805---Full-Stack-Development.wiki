@@ -66,3 +66,18 @@
 * Tested the app working in Heroku
 * Created new_branch and merged the changes based on feedback by creating a pull request.
 * Created issues and assigned to harshani.
+
+
+**Sprint 6**
+
+
+***
+
+
+* Added instructor role in the internship site.
+* Provided access to the instructor role to display all student and internship data.
+* Changed css for register and login page
+* Removed pylint errors
+* Deployed the app to Heroku.
+* Created new_branch and merged the changes based on feedback by creating a pull request.
+* Created issues and assigned to harshani.
